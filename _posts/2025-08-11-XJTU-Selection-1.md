@@ -540,7 +540,7 @@ signed main()
 
 我，我吗？
 
-### k - Unique Activities
+### K - Unique Activities
 
 题意：给定一个由大写字母组成的字符串，找到只出现一次的最短子串。如果有多个最短子串，输出第一次出现的那个。
 
