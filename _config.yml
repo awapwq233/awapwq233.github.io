@@ -147,6 +147,9 @@ pwa:
 
 paginate: 10
 
+# Publish posts dated in the future instead of skipping them
+future: true
+
 # The base URL of your site
 baseurl: ""
 
